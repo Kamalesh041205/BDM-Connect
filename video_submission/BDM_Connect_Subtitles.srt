@@ -1,0 +1,75 @@
+1
+00:00:00,000 --> 00:00:12,000
+Hello everyone. Today, I am presenting BDM Connect, a retail outlet visit management system developed as part of the Intersect internship challenge.
+
+2
+00:00:12,000 --> 00:00:25,000
+The business distributes Apple iPhones across Tamil Nadu and manages approximately 800 retail outlets through 12 Business Development Managers, yet only around 290 outlets bill in a typical month.
+
+3
+00:00:25,000 --> 00:00:40,000
+The challenge is not simply tracking visits—it is understanding whether the right outlets are visited, whether meaningful discussions happen, and what outcomes they produce. That is what BDM Connect solves.
+
+4
+00:00:40,000 --> 00:00:54,000
+My first design decision was to build the application BDM-first rather than focusing only on management reporting.
+
+5
+00:00:54,000 --> 00:01:08,000
+The dashboard gives an overview of the assigned territory, outlet activity, and important business indicators so the BDM knows what to do today.
+
+6
+00:01:08,000 --> 00:01:20,000
+Instead of manually searching hundreds of rows, the BDM can immediately spot inactive outlets, declining outlets, and outlets requiring follow-up.
+
+7
+00:01:20,000 --> 00:01:33,000
+Next, let's look at an individual retail outlet. Before visiting a shop, the BDM should understand how that business has performed.
+
+8
+00:01:33,000 --> 00:01:47,000
+Here, I can select an outlet and view its six-month billing history, monthly chart, and patterns such as declining sales or zero-billing months.
+
+9
+00:01:47,000 --> 00:02:00,000
+This changes the purpose of the visit—from simply asking for an order to having an informed discussion about what support the outlet needs.
+
+10
+00:02:00,000 --> 00:02:15,000
+Now let's look at the core feature: the structured outlet visit workflow. Starting a visit records the outlet, BDM, timestamp, and browser GPS where permitted.
+
+11
+00:02:15,000 --> 00:02:32,000
+GPS alone cannot distinguish nearby shops sharing a wall, so location capture is treated as supporting evidence rather than absolute proof of a visit.
+
+12
+00:02:32,000 --> 00:02:50,000
+Next is an outlet-type-specific checklist with at most five questions, keeping it short and practical for BDMs travelling all day.
+
+13
+00:02:50,000 --> 00:03:10,000
+Beyond the checklist, the BDM records business challenges, agreed actions, optional order and payment amounts, and a follow-up date.
+
+14
+00:03:10,000 --> 00:03:30,000
+Once reviewed, completing the visit calculates duration and saves everything to SQLite.
+
+15
+00:03:30,000 --> 00:03:48,000
+In Visit History, the BDM can review past interactions, and Management can inspect territory coverage and visit outcomes in Manager Overview.
+
+16
+00:03:48,000 --> 00:04:05,000
+The system keeps captured location evidence distinct from proof of conversation quality, maintaining honest accountability.
+
+17
+00:04:05,000 --> 00:04:30,000
+Technically, BDM Connect uses Python, Streamlit, SQLite, Pandas, and Plotly—keeping data processing, database operations, and UI cleanly separated.
+
+18
+00:04:30,000 --> 00:04:55,000
+I deliberately excluded automated route optimization to nail the end-to-end visit workflow first. Future improvements include QR verification, offline sync, route planning, production auth, and ERP integration.
+
+19
+00:04:55,000 --> 00:05:00,000
+Thank you for watching my demonstration of BDM Connect.

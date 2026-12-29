@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+database/app.db
+/data/*.csv
+.DS_Store
+.env
+*.log
+*.tmp
